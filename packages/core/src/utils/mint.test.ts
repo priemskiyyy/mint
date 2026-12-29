@@ -139,6 +139,29 @@ describe("`keys`", () => {
       7, 42,
     ]);
   });
+
+  test("leaves out an old spelling, under which nothing would be found", () => {
+    const { user } = mint({ kinds: { user: { prefix: "usr", was: ["mem"] } } });
+
+    expect(
+      user.keys({
+        mem_01h2xcejqtf2nbrexx3vqjhp41: 1,
+        usr_01h2xcejqtf2nbrexx3vqjhp41: 2,
+      }),
+    ).toEqual(["usr_01h2xcejqtf2nbrexx3vqjhp41"]);
+  });
+});
+
+test("`which` finds the kind of an old spelling, and gives the ID of today", () => {
+  const { which } = mint({
+    kinds: { user: { prefix: "usr", was: ["mem"] }, team: "team" },
+  });
+
+  expect(which("mem_01h2xcejqtf2nbrexx3vqjhp41")).toEqual({
+    status: "ok",
+    kind: "user",
+    id: "usr_01h2xcejqtf2nbrexx3vqjhp41",
+  });
 });
 
 describe("a value that got past `parse`", () => {
