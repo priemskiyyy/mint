@@ -1,0 +1,168 @@
+src/contracts/declare.contracts.ts
+  the "_" comes by itself
+    TS2322 Type '"usr_"' is not assignable to type '"usr_" & Hint<"\"usr_\" is no prefix. Write letters from a to z, with \"_\" only between them">'.
+      Type 'string' is not assignable to type 'Hint<"\"usr_\" is no prefix. Write letters from a to z, with \"_\" only between them">'.
+  a capital
+    TS2322 Type '"Usr"' is not assignable to type '"Usr" & Hint<"\"Usr\" is no prefix. Write letters from a to z, with \"_\" only between them">'.
+      Type 'string' is not assignable to type 'Hint<"\"Usr\" is no prefix. Write letters from a to z, with \"_\" only between them">'.
+  a digit
+    TS2322 Type '"usr2"' is not assignable to type '"usr2" & Hint<"\"usr2\" is no prefix. Write letters from a to z, with \"_\" only between them">'.
+      Type 'string' is not assignable to type 'Hint<"\"usr2\" is no prefix. Write letters from a to z, with \"_\" only between them">'.
+  nothing at all
+    TS2322 Type '""' is not assignable to type '"" & Hint<"\"\" is no prefix. Write letters from a to z, with \"_\" only between them">'.
+      Type 'string' is not assignable to type 'Hint<"\"\" is no prefix. Write letters from a to z, with \"_\" only between them">'.
+  a wrong prefix in the other form
+    TS2322 Type 'Spec<"hex", "USR">' is not assignable to type 'Spec<"hex", "USR"> & Hint<"\"USR\" is no prefix. Write letters from a to z, with \"_\" only between them">'.
+      Property '[hint]' is missing in type 'Spec<"hex", "USR">' but required in type 'Hint<"\"USR\" is no prefix. Write letters from a to z, with \"_\" only between them">'.
+  a wrong old prefix
+    TS2322 Type '{ prefix: "usr"; was: ["User"]; }' is not assignable to type '{ readonly prefix: "usr"; readonly was: readonly ["User"]; } & Hint<"\"User\" is no prefix. Write letters from a to z, with \"_\" only between them">'.
+      Property '[hint]' is missing in type '{ prefix: "usr"; was: ["User"]; }' but required in type 'Hint<"\"User\" is no prefix. Write letters from a to z, with \"_\" only between them">'.
+  the same prefix as person
+    TS2322 Type '"usr"' is not assignable to type '"usr" & Hint<"Nobody could tell it apart from person. Give one of them another prefix">'.
+      Type 'string' is not assignable to type 'Hint<"Nobody could tell it apart from person. Give one of them another prefix">'.
+  the same prefix as user
+    TS2322 Type '"usr"' is not assignable to type '"usr" & Hint<"Nobody could tell it apart from user. Give one of them another prefix">'.
+      Type 'string' is not assignable to type 'Hint<"Nobody could tell it apart from user. Give one of them another prefix">'.
+  the same prefix, and a longer form does not help
+    TS2322 Type '"usr"' is not assignable to type '"usr" & Hint<"Nobody could tell it apart from person. Give one of them another prefix">'.
+      Type 'string' is not assignable to type 'Hint<"Nobody could tell it apart from person. Give one of them another prefix">'.
+  the same prefix in the longer form
+    TS2322 Type 'Spec<"hex", "usr">' is not assignable to type 'Spec<"hex", "usr"> & Hint<"Nobody could tell it apart from user. Give one of them another prefix">'.
+      Property '[hint]' is missing in type 'Spec<"hex", "usr">' but required in type 'Hint<"Nobody could tell it apart from user. Give one of them another prefix">'.
+  somebody has its old prefix
+    TS2322 Type '{ prefix: "mbr"; was: ["usr"]; }' is not assignable to type '{ readonly prefix: "mbr"; readonly was: readonly ["usr"]; } & Hint<"Nobody could tell it apart from user. Give one of them another prefix">'.
+      Property '[hint]' is missing in type '{ prefix: "mbr"; was: ["usr"]; }' but required in type 'Hint<"Nobody could tell it apart from user. Give one of them another prefix">'.
+  an old prefix stays taken
+    TS2322 Type '"usr"' is not assignable to type '"usr" & Hint<"Nobody could tell it apart from member. Give one of them another prefix">'.
+      Type 'string' is not assignable to type 'Hint<"Nobody could tell it apart from member. Give one of them another prefix">'.
+  ours begins like theirs
+    TS2322 Type '"cus"' is not assignable to type '"cus" & Hint<"Nobody could tell it apart from customer. Give one of them another prefix">'.
+      Type 'string' is not assignable to type 'Hint<"Nobody could tell it apart from customer. Give one of them another prefix">'.
+  theirs begins like ours
+    TS2322 Type 'Spec<"foreign", "cus_">' is not assignable to type 'Spec<"foreign", "cus_"> & Hint<"Nobody could tell it apart from user. Give one of them another prefix">'.
+      Property '[hint]' is missing in type 'Spec<"foreign", "cus_">' but required in type 'Hint<"Nobody could tell it apart from user. Give one of them another prefix">'.
+  theirs begins like theirs
+    TS2322 Type 'Spec<"foreign", "sk_live_">' is not assignable to type 'Spec<"foreign", "sk_live_"> & Hint<"Nobody could tell it apart from key. Give one of them another prefix">'.
+      Property '[hint]' is missing in type 'Spec<"foreign", "sk_live_">' but required in type 'Hint<"Nobody could tell it apart from key. Give one of them another prefix">'.
+  theirs is the beginning of theirs
+    TS2322 Type 'Spec<"foreign", "sk_">' is not assignable to type 'Spec<"foreign", "sk_"> & Hint<"Nobody could tell it apart from live. Give one of them another prefix">'.
+      Property '[hint]' is missing in type 'Spec<"foreign", "sk_">' but required in type 'Hint<"Nobody could tell it apart from live. Give one of them another prefix">'.
+  a function of Mint
+    TS2322 Type '"whi"' is not assignable to type '"whi" & Hint<"\"which\" is a function of Mint. Call the kind something else">'.
+      Type 'string' is not assignable to type 'Hint<"\"which\" is a function of Mint. Call the kind something else">'.
+  a function of Mint, too
+    TS2322 Type '"eit"' is not assignable to type '"eit" & Hint<"\"either\" is a function of Mint. Call the kind something else">'.
+      Type 'string' is not assignable to type 'Hint<"\"either\" is a function of Mint. Call the kind something else">'.
+  a prefix is a text
+    TS2322 Type 'number' is not assignable to type 'Declared'.
+  an ID of somebody else has no old prefix of ours
+    TS2322 Type 'Spec<"foreign", "cst_">' is not assignable to type 'string | Spec<"hex">'.
+      Type '"foreign"' is not assignable to type '"hex"'.
+  a clock gives a number
+    TS2322 Type '() => Date' is not assignable to type '() => number'.
+      Type 'Date' is not assignable to type 'number'.
+  it is called random
+    TS2353 Object literal may only specify known properties, and 'getRandomValues' does not exist in type 'MintOptions<{  ... adonly user: "usr"; }, OwnNames<{ readonly user: "usr"; }>, "usr_", ForeignNames<{ readonly user: "usr"; }>, never>; }'.
+  there are no kinds
+    TS2353 Object literal may only specify known properties, and 'user' does not exist in type 'MintOptions<Declarations> & { kinds: RefuseAll<Declarations, OwnNames<Declarations>, never, ForeignNames<Declarations>, never>; }'.
+  there is no such code
+    TS2345 Argument of type '"no luck"' is not assignable to parameter of type 'MintErrorCode'.
+src/contracts/standard.contracts.ts
+  a schema keeps the kind
+    TS2345 Argument of type 'Id<"user", string>' is not assignable to parameter of type 'Id<"team">'.
+      Type '"user"' is not assignable to type '"team"'.
+  an address holds text
+    TS2345 Argument of type 'string | number' is not assignable to parameter of type 'number'.
+      Type 'string' is not assignable to type 'number'.
+  it may be a user
+    TS2345 Argument of type 'Id<"user"> | Id<"team">' is not assignable to parameter of type 'Id<"team">'.
+      Type '"user"' is not assignable to type '"team"'.
+  all kinds together are no schema
+    TS2345 Argument of type 'Ids<{ readonly user: "usr"; readonly team: "team"; readonly device: Spec<"uuid", "">; readon ... >' is not assignable to parameter of type 'StandardSchemaV1<unknown, unknown> & StandardJSONSchemaV1<unknown, unknown>'.
+      Property '"~standard"' is missing in type 'Ids<{ readonly user: "usr"; readonly team: "team"; readonly device: ... "foreign", "cus_">; readonly invoice: Spec<"number", "">; }>' but required in type 'StandardSchemaV1<unknown, unknown>'.
+src/contracts/testing.contracts.ts
+  the ID of a device
+    TS2345 Argument of type 'Id<"device">' is not assignable to parameter of type 'Id<"user">'.
+      Type '"device"' is not assignable to type '"user"'.
+  others make these
+    TS2339 Property 'make' does not exist on type 'Kind<"customer">'.
+  the database counts these
+    TS2339 Property 'make' does not exist on type 'Kind<"invoice", number>'.
+  which one
+    TS2554 Expected 1 arguments, but got 0.
+  `make` is not for the app
+    TS2339 Property 'make' does not exist on type 'TimedKind<"user">'.
+  nobody here can make a good one to begin with
+    TS2322 Type '"customer"' is not assignable to type 'OwnName<Ids<{ readonly user: "usr"; readonly device: Spec<"uuid", "">; readonly customer: Spec<"foreign", "cus_">; readonly invoice: Spec<"number", "">; }>>'.
+  there is no such kind
+    TS2322 Type '"folder"' is not assignable to type 'OwnName<Ids<{ readonly user: "usr"; readonly device: Spec<"uuid", "">; readonly customer: Spec<"foreign", "cus_">; readonly invoice: Spec<"number", "">; }>>'.
+  it says whether it was taken
+    TS2322 Type 'string' is not assignable to type 'boolean | Promise<boolean>'.
+  a function of Mint is no kind
+    TS2322 Type '"which"' is not assignable to type 'OwnName<Ids<{ readonly user: "usr"; readonly device: Spec<"uuid", "">; readonly customer: Spec<"foreign", "cus_">; readonly invoice: Spec<"number", "">; }>>'.
+  a mint, and not one kind of it
+    TS2739 Type 'TimedKind<"user">' is missing the following properties from type 'AnyIds': which, either
+  a seed is a number
+    TS2322 Type 'string' is not assignable to type 'number'.
+src/contracts/use.contracts.ts
+  swapped, here
+    TS2322 Type 'Id<"user">' is not assignable to type 'Id<"folder">'.
+      Type '"user"' is not assignable to type '"folder"'.
+  swapped, and here
+    TS2322 Type 'Id<"folder">' is not assignable to type 'Id<"user">'.
+      Type '"folder"' is not assignable to type '"user"'.
+  a text from anywhere
+    TS2345 Argument of type 'string' is not assignable to parameter of type 'Id<"folder">'.
+      Type 'string' is not assignable to type '{ [kind]: "folder"; }'.
+  an ID that lost its type
+    TS2345 Argument of type 'string' is not assignable to parameter of type 'Id<"folder">'.
+      Type 'string' is not assignable to type '{ [kind]: "folder"; }'.
+  a changed ID is none
+    TS2345 Argument of type 'string' is not assignable to parameter of type 'Id<"folder">'.
+      Type 'string' is not assignable to type '{ [kind]: "folder"; }'.
+  nobody looked whether it is one
+    TS2339 Property 'id' does not exist on type 'Parsed<Id<"folder", string>>'.
+      Property 'id' does not exist on type 'Invalid'.
+  nobody looked which one it is
+    TS2345 Argument of type 'Id<"user"> | Id<"folder"> | Id<"member"> | Id<"old"> | Id<"customer">' is not assignable to parameter of type 'Id<"folder">'.
+      Type '"user"' is not assignable to type '"folder"'.
+  the time of a user, asked at the folders
+    TS2345 Argument of type 'Id<"user">' is not assignable to parameter of type 'Id<"folder">'.
+      Type '"user"' is not assignable to type '"folder"'.
+  a number is not the number of an invoice
+    TS2345 Argument of type 'number' is not assignable to parameter of type 'Id<"invoice", number>'.
+      Type 'number' is not assignable to type '{ [kind]: "invoice"; }'.
+  others make these
+    TS2339 Property 'create' does not exist on type 'Kind<"customer">'.
+  the database counts these
+    TS2339 Property 'create' does not exist on type 'Kind<"invoice", number>'.
+  a UUID of version 4 has no time in it
+    TS2339 Property 'at' does not exist on type 'OwnKind<"device">'.
+  a UUID has no lowest one of a moment that everybody keeps to
+    TS2339 Property 'since' does not exist on type 'OwnKind<"device">'.
+  there is no such kind
+    TS2339 Property 'team' does not exist on type 'Ids<{ readonly user: "usr"; readonly folder: "fol"; readonly old: Spec ... eadonly device: Spec<"uuid", "">; readonly customer: Spec<"foreign", "cus_">; readonly invoice: Spec<"number", "">; }>'.
+  nobody can tell by a bare UUID
+    TS2345 Argument of type '"device"' is not assignable to parameter of type '"customer" | "folder" | "member" | "old" | "user"'.
+  one of nothing
+    TS2555 Expected at least 1 arguments, but got 0.
+  a new ID needs nothing
+    TS2554 Expected 0 arguments, but got 1.
+  `uuid()` is not in the answer
+    TS2367 This comparison appears to be unintentional because the types '"customer" | "folder" | "member" | "old" | "user"' and '"device"' have no overlap.
+  there is no reason beside "invalid", because it can be anything
+    TS2339 Property 'because' does not exist on type '{ status: "invalid"; } | Found<{ readonly user: "usr"; readonly fol ... eadonly device: Spec<"uuid", "">; readonly customer: Spec<"foreign", "cus_">; readonly invoice: Spec<"number", "">; }>'.
+      Property 'because' does not exist on type '{ status: "invalid"; }'.
+  an old spelling is no kind of its own
+    TS2367 This comparison appears to be unintentional because the types '"customer" | "folder" | "member" | "old" | "user"' and '"mem"' have no overlap.
+  `folder` is forgotten
+    TS2349 This expression is not callable.
+      Type 'NonExhaustiveError<{ status: "ok"; kind: "folder"; id: Id<"folder">; }>' has no call signatures.
+  `member` is forgotten
+    TS2349 This expression is not callable.
+      Type 'NonExhaustiveError<{ status: "ok"; kind: "member"; id: Id<"member">; }>' has no call signatures.
+  an answer has to be looked at
+    TS1360 Type 'Parsed<Id<"folder", string>>' does not satisfy the expected type 'Parsed<Id<"user">>'.
+      Type '"folder"' is not assignable to type '"user"'.
+  `invoice` is forgotten
+    TS2741 Property 'invoice' is missing in type '{ user: string; folder: string; old: string; member: string; device: st ... ype '{ user: string; member: string; old: string; customer: string; device: string; invoice: string; folder: string; }'.
