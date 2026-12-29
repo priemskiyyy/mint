@@ -1,0 +1,17 @@
+{
+  "name": "mint-databases",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "description": "A real PostgreSQL and a real D1 for the tests, each new and empty.",
+  "exports": {
+    "./d1": "./src/startD1.ts",
+    "./postgres": "./src/startPostgres.ts"
+  },
+  "scripts": {
+    "lint:typescript": "tsc --noEmit"
+  },
+  "dependencies": {
+    "miniflare": "5.20261217.1"
+  }
+}
