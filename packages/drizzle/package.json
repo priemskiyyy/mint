@@ -1,0 +1,69 @@
+{
+  "name": "@priemskiyyy/mint-drizzle",
+  "version": "0.1.0",
+  "description": "Mint for Drizzle: columns that know which ID they hold, and primary keys that make their own.",
+  "keywords": [
+    "drizzle",
+    "drizzle-orm",
+    "postgres",
+    "sqlite",
+    "d1",
+    "id",
+    "typeid",
+    "uuidv7",
+    "branded-types",
+    "mint"
+  ],
+  "type": "module",
+  "license": "MIT",
+  "homepage": "https://github.com/priemskiyyy/mint",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/priemskiyyy/mint.git",
+    "directory": "packages/drizzle"
+  },
+  "bugs": {
+    "url": "https://github.com/priemskiyyy/mint/issues"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "sideEffects": false,
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "exports": {
+    "./postgres": {
+      "types": "./dist/postgres.d.ts",
+      "import": "./dist/postgres.js",
+      "default": "./dist/postgres.js"
+    },
+    "./sqlite": {
+      "types": "./dist/sqlite.d.ts",
+      "import": "./dist/sqlite.js",
+      "default": "./dist/sqlite.js"
+    },
+    "./tools": {
+      "types": "./dist/tools.d.ts",
+      "import": "./dist/tools.js",
+      "default": "./dist/tools.js"
+    }
+  },
+  "scripts": {
+    "build": "tsdown",
+    "lint:typescript": "tsc --noEmit && ../../tools/typescript-7/node_modules/.bin/tsc --noEmit && ../../tools/typescript-7/node_modules/.bin/tsc --noEmit --exactOptionalPropertyTypes false"
+  },
+  "peerDependencies": {
+    "@priemskiyyy/mint": ">=0.1.0 <0.2",
+    "drizzle-orm": ">=0.44.0 <1 || >=1.0.0-rc.6 <2"
+  },
+  "devDependencies": {
+    "@priemskiyyy/mint": "workspace:*",
+    "@types/pg": "8.23.1",
+    "drizzle-orm": "0.45.4",
+    "mint-databases": "workspace:*",
+    "pg": "8.23.1"
+  }
+}
