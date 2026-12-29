@@ -51,8 +51,6 @@ The oldest Zod that is tested is 4.1.0, and the newest 4.6.7. Zod Mini is not te
 
 <!-- #endregion page -->
 
-**Not published yet.**
-
 ## License
 
 MIT

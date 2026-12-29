@@ -4,8 +4,6 @@
 
 The `mint` command. It says what an ID is, watches over your prefixes, writes the SQL for a renamed one, and attacks your own checks.
 
-> Not published yet.
-
 ```sh
 pnpm add -D @priemskiyyy/mint @priemskiyyy/mint-cli
 ```
