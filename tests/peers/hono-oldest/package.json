@@ -1,0 +1,10 @@
+{
+  "name": "mint-peers-hono-oldest",
+  "private": true,
+  "type": "module",
+  "mint": "hono",
+  "dependencies": {
+    "@priemskiyyy/mint": "workspace:*",
+    "hono": "4.10.0"
+  }
+}

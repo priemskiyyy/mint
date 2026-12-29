@@ -1,0 +1,15 @@
+{
+  "name": "mint-peers-eslint-oldest",
+  "private": true,
+  "type": "module",
+  "mint": "eslint",
+  "dependencies": {
+    "@priemskiyyy/mint": "workspace:*",
+    "@typescript-eslint/parser": "8.72.1",
+    "@typescript-eslint/rule-tester": "8.72.1",
+    "@typescript-eslint/utils": "8.72.1",
+    "eslint": "9.39.5",
+    "typescript": "5.8.3",
+    "typescript-eslint": "8.72.1"
+  }
+}

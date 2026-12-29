@@ -1,0 +1,10 @@
+{
+  "name": "mint-peers-zod-oldest",
+  "private": true,
+  "type": "module",
+  "mint": "zod",
+  "dependencies": {
+    "@priemskiyyy/mint": "workspace:*",
+    "zod": "4.1.0"
+  }
+}

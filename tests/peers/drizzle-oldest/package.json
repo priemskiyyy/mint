@@ -1,0 +1,13 @@
+{
+  "name": "mint-peers-drizzle-oldest",
+  "private": true,
+  "type": "module",
+  "mint": "drizzle",
+  "dependencies": {
+    "@priemskiyyy/mint": "workspace:*",
+    "@types/pg": "8.23.1",
+    "drizzle-orm": "0.44.0",
+    "mint-databases": "workspace:*",
+    "pg": "8.23.1"
+  }
+}

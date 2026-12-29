@@ -1,0 +1,10 @@
+{
+  "name": "mint-peers-effect-oldest",
+  "private": true,
+  "type": "module",
+  "mint": "effect",
+  "dependencies": {
+    "@priemskiyyy/mint": "workspace:*",
+    "effect": "4.2.0"
+  }
+}
