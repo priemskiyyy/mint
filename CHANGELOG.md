@@ -1,6 +1,6 @@
 # Changelog
 
-## @priemskiyyy/mint 0.1.0 - Unreleased
+## @priemskiyyy/mint 0.1.0 - 2026-12-29
 
 The first version.
 
@@ -12,26 +12,26 @@ The first version.
 - `/testing` has `createTestMint`, `attack`, `listWrong`, `fuzz` and `stress`.
 - `/tools` has `inspect`, `remint` and `listPatterns`, for whoever builds on Mint.
 
-## @priemskiyyy/mint-hono 0.1.0 - Unreleased
+## @priemskiyyy/mint-hono 0.1.0 - 2026-12-29
 
 The first version.
 
 - `param`, `query` and `header` check an ID and give it with its type. A wrong one is a 404 in the address and a 400 everywhere else.
 - `query.optional` and `header.optional`, many IDs at once, and `hono({ notFound, badRequest })` for your own words.
 
-## @priemskiyyy/mint-effect 0.1.0 - Unreleased
+## @priemskiyyy/mint-effect 0.1.0 - 2026-12-29
 
 The first version.
 
 - `effect(ids)` gives every kind a `schema`, and `parse`, `from` and `create` as effects. `InvalidId` is the error, and `Ids` the service, with `Ids.layer` and `Ids.test()`.
 
-## @priemskiyyy/mint-zod 0.1.0 - Unreleased
+## @priemskiyyy/mint-zod 0.1.0 - 2026-12-29
 
 The first version.
 
 - `zod(ids.folder)` is a schema of Zod 4 that says the same as the kind, with its pattern in JSON Schema.
 
-## @priemskiyyy/mint-drizzle 0.1.0 - Unreleased
+## @priemskiyyy/mint-drizzle 0.1.0 - 2026-12-29
 
 The first version.
 
@@ -39,7 +39,7 @@ The first version.
 - `{ as: "uuid" }` keeps an ID in 16 bytes, and `.array()` is a list of them.
 - `/tools` has `listColumns`, which finds every column with IDs in your tables.
 
-## @priemskiyyy/mint-cli 0.1.0 - Unreleased
+## @priemskiyyy/mint-cli 0.1.0 - 2026-12-29
 
 The first version.
 
@@ -48,7 +48,7 @@ The first version.
 - `mint rename` prints the SQL that moves rows to another prefix or form, with their foreign keys, for PostgreSQL, SQLite and D1.
 - `mint attack` runs the attacks of a file, `mint stress` makes many IDs in several processes, and `mint create` makes some for you.
 
-## @priemskiyyy/mint-eslint 0.1.0 - Unreleased
+## @priemskiyyy/mint-eslint 0.1.0 - 2026-12-29
 
 The first version.
 
