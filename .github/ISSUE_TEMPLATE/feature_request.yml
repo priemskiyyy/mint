@@ -1,0 +1,16 @@
+name: Feature request
+description: Something that Mint does not cover.
+labels: [enhancement]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What do you want to build?
+      description: What your IDs have to do, and where Mint falls short.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: How could it look?
+      description: A few lines of code help.

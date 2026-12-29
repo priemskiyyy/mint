@@ -1,0 +1,27 @@
+name: Bug report
+description: Mint takes a wrong ID, refuses a right one, or makes one that it should not.
+labels: [bug]
+body:
+  - type: textarea
+    id: behavior
+    attributes:
+      label: What happened?
+      description: What you called, what it answered, and what you expected. Make up the ID, or change its last signs. One of a real person does not belong here.
+      render: ts
+    validations:
+      required: true
+  - type: textarea
+    id: kinds
+    attributes:
+      label: How are the kinds declared?
+      placeholder: 'mint({ kinds: { folder: "fol" } })'
+      render: ts
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Where?
+      description: The versions of Mint, of TypeScript and of Node, React Native or the browser. For a database, which one and which version. For a phone, say whether it was a real one.
+    validations:
+      required: true
