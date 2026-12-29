@@ -12,6 +12,8 @@ export default defineConfig({
   sourcemap: true,
   // Any other package that gets in would be a mistake, and fails the build.
   deps: { onlyBundle: ["@priemskiyyy/mint"] },
+  // Its license has to go along with every copy.
+  copy: [{ from: "node_modules/@priemskiyyy/mint/LICENSE", to: "dist/mint" }],
   outputOptions: {
     // Without this it would lie in `dist/node_modules/.pnpm/@priemskiyyy_mint@0.1.0/node_modules/…`.
     entryFileNames: ({ name }) =>

@@ -480,6 +480,10 @@ const verifyBundled = (tarball) => {
   const files = packed.files.map((file) => file.path);
 
   assert(files.includes("dist/mint/utils/mint.js"));
+  assert(
+    files.includes("dist/mint/LICENSE"),
+    "Mint lies inside without its license",
+  );
   assert(files.includes("dist/mint/types/Id.d.ts"));
 
   for (const file of files) {
