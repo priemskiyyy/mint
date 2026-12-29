@@ -1,0 +1,62 @@
+{
+  "name": "@priemskiyyy/mint-cli",
+  "version": "0.1.0",
+  "description": "The mint command: says what an ID is, watches over your prefixes, writes the SQL for a renamed one, and attacks your own checks.",
+  "type": "module",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/priemskiyyy/mint.git",
+    "directory": "packages/cli"
+  },
+  "bugs": {
+    "url": "https://github.com/priemskiyyy/mint/issues"
+  },
+  "homepage": "https://github.com/priemskiyyy/mint",
+  "publishConfig": {
+    "access": "public"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "bin": {
+    "mint": "./dist/mint.js"
+  },
+  "engines": {
+    "node": ">=22.18.0"
+  },
+  "scripts": {
+    "build": "tsdown",
+    "lint:typescript": "tsc --noEmit && ../../tools/typescript-7/node_modules/.bin/tsc --noEmit && ../../tools/typescript-7/node_modules/.bin/tsc --noEmit --exactOptionalPropertyTypes false"
+  },
+  "peerDependencies": {
+    "@priemskiyyy/mint": ">=0.1.0 <0.2",
+    "@priemskiyyy/mint-drizzle": ">=0.1.0 <0.2"
+  },
+  "devDependencies": {
+    "@priemskiyyy/mint": "workspace:*",
+    "@priemskiyyy/mint-drizzle": "workspace:*",
+    "@types/pg": "8.23.1",
+    "drizzle-orm": "0.45.4",
+    "mint-databases": "workspace:*",
+    "pg": "8.23.1"
+  },
+  "keywords": [
+    "id",
+    "typeid",
+    "uuidv7",
+    "prefix",
+    "migration",
+    "testing",
+    "cli",
+    "typescript",
+    "mint"
+  ],
+  "peerDependenciesMeta": {
+    "@priemskiyyy/mint-drizzle": {
+      "optional": true
+    }
+  }
+}
