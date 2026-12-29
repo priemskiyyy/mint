@@ -123,8 +123,6 @@ The oldest ESLint that is tested is 9.39.5, and the newest 10.17.0.
 
 <!-- #endregion page -->
 
-**Not published yet.**
-
 ## License
 
 MIT

@@ -99,8 +99,6 @@ The oldest Hono that is tested is 4.10.0, and the newest 5.0.5.
 
 <!-- #endregion page -->
 
-**Not published yet.**
-
 ## License
 
 MIT

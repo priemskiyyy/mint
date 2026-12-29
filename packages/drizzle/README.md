@@ -104,8 +104,6 @@ The oldest Drizzle that is tested is 0.44.0, and the newest are 0.45.4 and 1.0.0
 
 <!-- #endregion page -->
 
-**Not published yet.**
-
 ## License
 
 MIT

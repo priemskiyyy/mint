@@ -110,8 +110,6 @@ The oldest Effect that is tested is 4.2.0, and the newest 4.2.2.
 
 <!-- #endregion page -->
 
-**Not published yet.**
-
 ## License
 
 MIT

@@ -7,7 +7,7 @@ description: "IDs that cannot be mixed up: one declaration gives each kind its t
 
 **IDs that cannot be mixed up.** One declaration gives each kind of ID its type, its maker, its check, its schema, its route parameter and its column.
 
-> Not published yet, and not seen on a real phone. [What was checked](./verification.md).
+> This is the first version, and nobody has seen it on a real phone yet. [What was checked](./verification.md).
 
 ```ts
 import { mint } from "@priemskiyyy/mint";

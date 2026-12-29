@@ -2,7 +2,7 @@
 
 **IDs that cannot be mixed up.** One declaration gives each kind of ID its type, its maker, its check, its schema, its route parameter and its column.
 
-> Not published yet. It agrees with every example of the TypeID specification, and its borders and its SQL were run against a real PostgreSQL, a real D1, Hono, Effect and Zod. **Nobody has made an ID with it on a real phone.** [What was checked, and what was not](docs/verification.md).
+> This is the first version. It agrees with every example of the TypeID specification, and its borders and its SQL were run against a real PostgreSQL, a real D1, Hono, Effect and Zod. **Nobody has made an ID with it on a real phone.** [What was checked, and what was not](docs/verification.md).
 
 The ID of a folder and the ID of a user are both a `string`. So this compiles, and somebody loses a folder:
 
