@@ -52,7 +52,7 @@ Mint is a `devDependency`, and nothing else:
 pnpm add -D @priemskiyyy/mint
 ```
 
-tsdown bundles whatever is no `dependency` and no `peerDependency`, the types too. Two settings make it better. One fails the build when any other package gets in. The other gives the files short names, where `unbundle: true` keeps one file for each module:
+tsdown bundles whatever is no `dependency` and no `peerDependency`, the types too. Three settings make it better. One fails the build when any other package gets in. One takes the license of Mint along, because MIT asks for it in every copy. The last one gives the files short names, where `unbundle: true` keeps one file for each module:
 
 ```ts
 // tsdown.config.ts
@@ -63,6 +63,8 @@ export default {
   unbundle: true,
   // Any other package that gets in would be a mistake, and fails the build.
   deps: { onlyBundle: ["@priemskiyyy/mint"] },
+  // Its license has to go along with every copy.
+  copy: [{ from: "node_modules/@priemskiyyy/mint/LICENSE", to: "dist/mint" }],
   outputOptions: {
     // Without this it would lie in `dist/node_modules/.pnpm/@priemskiyyy_mint@0.1.0/node_modules/…`.
     entryFileNames: ({ name }: { name: string }) =>
