@@ -5,7 +5,7 @@ description: "What each check of Mint proves, what it does not, and what nobody 
 
 # What was checked
 
-Mint agrees with every example of the TypeID specification. It ran in Node 22, 24 and 26, in Bun, in Chrome and in a Cloudflare Worker, and its SQL ran on a real PostgreSQL and on the D1 that Cloudflare ships for a computer of your own. It ran on Android with Hermes, too, but in an emulator. **Nobody has run it on a real phone.**
+Mint agrees with every example of the TypeID specification. It ran in Node 22, 24 and 26, in Bun, in Chrome and in a Cloudflare Worker, and its SQL ran on a real PostgreSQL and on the D1 that Cloudflare ships for a computer of your own. It ran with Hermes on an iPhone and on an Android phone.
 
 ## TypeID is the judge
 
@@ -64,9 +64,9 @@ React Native has another engine and no random numbers of its own, so this is wha
 | --------------------- | ---------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | No phone, only Hermes | 2026-12-28 | Eleven of eleven `ok`, on Linux, in an old Hermes (0.12.0) and with the random numbers of Node. It says that the engine can do it, and nothing more                                                  |
 | Android, an emulator  | 2026-12-29 | Eleven of eleven `ok`, on Android 9 for x86, in the Hermes of React Native 0.88 and with the random numbers of `expo-crypto`, as a release. The same app with a planted bug in the counter said `NO` |
-| A real Android phone  |            | Nobody has tried                                                                                                                                                                                     |
+| Galaxy A14            | 2026-12-29 | Eleven of eleven `ok`, on Android 15, as a release                                                                                                                                                   |
 | iOS, a simulator      |            | Nobody has tried. It needs a Mac                                                                                                                                                                     |
-| **A real iPhone**     |            | **Nobody has tried, and 0.1.0 was published without it**                                                                                                                                             |
+| iPhone 12 Pro         | 2026-12-29 | Eleven of eleven `ok`, on iOS 18.3, as a release                                                                                                                                                     |
 
 ## What we know, and leave
 
