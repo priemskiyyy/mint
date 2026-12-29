@@ -1,0 +1,57 @@
+{
+  "name": "@priemskiyyy/mint-effect",
+  "version": "0.1.0",
+  "description": "Mint for Effect: schemas, an error with a tag, and IDs that a test knows before.",
+  "keywords": [
+    "effect",
+    "schema",
+    "service",
+    "layer",
+    "id",
+    "typeid",
+    "uuidv7",
+    "branded-types",
+    "mint"
+  ],
+  "type": "module",
+  "license": "MIT",
+  "homepage": "https://github.com/priemskiyyy/mint",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/priemskiyyy/mint.git",
+    "directory": "packages/effect"
+  },
+  "bugs": {
+    "url": "https://github.com/priemskiyyy/mint/issues"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "sideEffects": false,
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "default": "./dist/index.js"
+    }
+  },
+  "scripts": {
+    "build": "tsdown",
+    "lint:typescript": "tsc --noEmit && ../../tools/typescript-7/node_modules/.bin/tsc --noEmit && ../../tools/typescript-7/node_modules/.bin/tsc --noEmit --exactOptionalPropertyTypes false"
+  },
+  "peerDependencies": {
+    "@priemskiyyy/mint": ">=0.1.0 <0.2",
+    "effect": ">=4.2.0 <5"
+  },
+  "devDependencies": {
+    "@priemskiyyy/mint": "workspace:*",
+    "effect": "4.2.2"
+  }
+}
