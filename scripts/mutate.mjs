@@ -94,6 +94,8 @@ const runVitest = (copy, options) =>
       {
         cwd: copy,
         timeout: LONGEST,
+        // One bug breaks 231 tests, which print 0.9 MB. Without this, Node ends the run after 1 MB.
+        maxBuffer: 64 * 1024 * 1024,
         env: { ...process.env, CI: "true", MINT_SEED },
       },
       (error, stdout, stderr) => {
