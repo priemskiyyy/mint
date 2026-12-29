@@ -1,0 +1,16 @@
+{
+  "name": "mint-snippets",
+  "private": true,
+  "type": "module",
+  "description": "What the examples of the READMEs and the documentation import. `scripts/verify-snippets.mjs` lends it to them.",
+  "dependencies": {
+    "@types/pg": "8.23.1",
+    "drizzle-orm": "0.45.4",
+    "effect": "4.2.2",
+    "eslint": "9.39.5",
+    "hono": "5.0.5",
+    "pg": "8.23.1",
+    "typescript-eslint": "8.77.0",
+    "zod": "4.6.7"
+  }
+}
