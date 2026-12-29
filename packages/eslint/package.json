@@ -1,0 +1,63 @@
+{
+  "name": "@priemskiyyy/mint-eslint",
+  "version": "0.1.0",
+  "description": "Mint for ESLint: finds IDs that are only a string, that come from nowhere, or that nobody checked.",
+  "keywords": [
+    "eslint",
+    "eslintplugin",
+    "eslint-plugin",
+    "typescript",
+    "id",
+    "typeid",
+    "uuidv7",
+    "branded-types",
+    "mint"
+  ],
+  "type": "module",
+  "license": "MIT",
+  "homepage": "https://github.com/priemskiyyy/mint",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/priemskiyyy/mint.git",
+    "directory": "packages/eslint"
+  },
+  "bugs": {
+    "url": "https://github.com/priemskiyyy/mint/issues"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "sideEffects": false,
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "default": "./dist/index.js"
+    }
+  },
+  "scripts": {
+    "build": "tsdown",
+    "lint:typescript": "tsc --noEmit && ../../tools/typescript-7/node_modules/.bin/tsc --noEmit && ../../tools/typescript-7/node_modules/.bin/tsc --noEmit --exactOptionalPropertyTypes false"
+  },
+  "peerDependencies": {
+    "@typescript-eslint/utils": ">=8.72.1 <9",
+    "eslint": ">=9.39.5 <11",
+    "typescript": ">=5.8.3 <6.1.0"
+  },
+  "devDependencies": {
+    "@priemskiyyy/mint": "workspace:*",
+    "@typescript-eslint/parser": "8.77.0",
+    "@typescript-eslint/rule-tester": "8.77.0",
+    "@typescript-eslint/utils": "8.77.0",
+    "eslint": "9.39.5",
+    "typescript": "6.0.3",
+    "typescript-eslint": "8.77.0"
+  }
+}
