@@ -1,0 +1,33 @@
+src/contracts/hono.contracts.ts
+  the two of one address cannot be mixed up
+    TS2345 Argument of type 'Id<"user", string>' is not assignable to parameter of type 'Id<"folder">'.
+      Type '"user"' is not assignable to type '"folder"'.
+  nor one of the query
+    TS2345 Argument of type 'Id<"folder", string>' is not assignable to parameter of type 'Id<"user">'.
+      Type '"folder"' is not assignable to type '"user"'.
+  an optional one may be missing
+    TS2345 Argument of type 'Id<"user", string> | undefined' is not assignable to parameter of type 'Id<"user">'.
+      Type 'undefined' is not assignable to type 'string'.
+  a number is no text
+    TS2345 Argument of type 'Id<"invoice", number>' is not assignable to parameter of type 'Id<"folder">'.
+      Type 'Id<"invoice", number>' is not assignable to type 'string'.
+  nobody checked this one
+    TS2345 Argument of type '"json"' is not assignable to parameter of type '"header" | "param" | "query"'.
+  `param` wants a kind, and not its name
+    TS2345 Argument of type 'string' is not assignable to parameter of type 'AnyKind'.
+  or what `parse` gives
+    TS2345 Argument of type '(value: unknown) => Parsed<Id<"user", string>>' is not assignable to parameter of type 'AnyKind'.
+  the client knows the kind, too
+    TS2345 Argument of type 'Id<"folder", string>' is not assignable to parameter of type 'Id<"user">'.
+      Type '"folder"' is not assignable to type '"user"'.
+  the query is missing
+    TS2345 Argument of type '{ param: { folder: string; user: string; }; header: { "x-invoice": string; }; }' is not assi ... ser: string; }; } & { query: { in: string; }; } & { query: { by?: string; }; } & { header: { "x-invoice": string; }; }'.
+      Property 'query' is missing in type '{ param: { folder: string; user: string; }; header: { "x-invoice": string; }; }' but required in type '{ query: { in: string; }; }'.
+  an answer is what a route gives, and no plain object
+    TS2322 Type '() => { status: string; }' is not assignable to type '(context: Context<Env, string, {}>) => Answer | Promise<Answer>'.
+      Type '{ status: string; }' is missing the following properties from type 'Response': headers, ok, redirected, statusText, and 11 more.
+  it is 422 now
+    TS2367 This comparison appears to be unintentional because the types '200 | 422' and '400' have no overlap.
+  no middleware has set this one
+    TS2769 No overload matches this call.
+      Argument of type '"team"' is not assignable to parameter of type 'never'.
