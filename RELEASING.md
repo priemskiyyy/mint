@@ -6,7 +6,7 @@ All packages have the same version. Each one has its own tag, such as `mint-v0.1
 
 ## Before a release
 
-1. Open `examples/expo` on a real iPhone and a real Android phone, [as described here](CONTRIBUTING.md#on-a-real-phone). **Nothing is published while a line starts with `NO`,** and the lines go into [What was checked](docs/verification.md#phones). 0.1.0 went out before anybody had done it.
+1. Open `examples/expo` on a real iPhone and a real Android phone, [as described here](CONTRIBUTING.md#on-a-real-phone). **Nothing is published while a line starts with `NO`,** and the lines go into [What was checked](docs/verification.md#phones). For 0.1.0 it was done an hour after the release.
 2. Raise the version in every `package.json`, in the peer ranges and in the skill, and write the changelog. `pnpm verify:release` finds what does not fit.
 3. Put the date in the headings of `CHANGELOG.md`. A release with `Unreleased` stops.
 4. Run `pnpm check`. Merge.

@@ -2,7 +2,7 @@
 
 **IDs that cannot be mixed up.** One declaration gives each kind of ID its type, its maker and its check. It depends on nothing.
 
-> This is the first version, and nobody has seen it on a real phone yet. [What was checked](https://github.com/priemskiyyy/mint/blob/main/docs/verification.md).
+> This is the first version. It answers the same on an iPhone and on an Android phone. [What was checked](https://github.com/priemskiyyy/mint/blob/main/docs/verification.md).
 
 ```ts
 import { foreign, hex, mint, number, uuid } from "@priemskiyyy/mint";

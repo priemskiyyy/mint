@@ -1,6 +1,6 @@
 # Mint on a phone
 
-It asks Mint the same questions that `pnpm test:everywhere` asks in Node, Bun, a Worker and Chrome, and shows one line for each. It ran in an emulator of Android. **Nobody has run it on a real phone yet.**
+It asks Mint the same questions that `pnpm test:everywhere` asks in Node, Bun, a Worker and Chrome, and shows one line for each. It ran on [an iPhone and an Android phone](../../docs/verification.md#phones), and every line said `ok`.
 
 ```sh
 pnpm install
