@@ -1,0 +1,48 @@
+src/contracts/effect.contracts.ts
+  the two cannot be mixed up
+    TS2345 Argument of type 'Id<"user", string>' is not assignable to parameter of type 'Id<"folder">'.
+      Type '"user"' is not assignable to type '"folder"'.
+  nor what came out of a schema
+    TS2345 Argument of type 'Id<"user", string>' is not assignable to parameter of type 'Id<"folder">'.
+      Type '"user"' is not assignable to type '"folder"'.
+  a wrong ID has to be handled
+    TS2322 Type 'InvalidId | SchemaError' is not assignable to type 'never'.
+      Type 'InvalidId' is not assignable to type 'never'.
+  there is no such reason
+    TS2367 This comparison appears to be unintentional because the types '"another kind" | "broken" | "not a number" | "not a string"' and '"late"' have no overlap.
+  whoever makes an ID needs `Ids`
+    TS2322 Type 'NeedsIds<Ids<{ readonly folder: "fol"; readonly user: "usr"; readonly device: Spec<"uuid", "">; readonly customer: Spec<"foreign", "cus_">; readonly invoice: Spec<"number", "">; }>>' is not assignable to type 'never'.
+  and the `Ids` of another mint is another one
+    TS2322 Type 'NeedsIds<Ids<{ readonly film: "flm"; }>>' is not assignable to type 'NeedsIds<Ids<{ readonly folder: "fo ... adonly device: Spec<"uuid", "">; readonly customer: Spec<"foreign", "cus_">; readonly invoice: Spec<"number", "">; }>>'.
+      Property 'film' is missing in type 'Ids<{ readonly folder: "fol"; readonly user: "usr"; readonly device: Spec< ...  Spec<"foreign", "cus_">; readonly invoice: Spec<"number", "">; }>' but required in type '{ film: TimedKind<"film">; }'.
+  also when that mint has all of these and one more
+    TS2322 Type 'NeedsIds<Ids<{ readonly film: "flm"; readonly device: Spec<"uuid", "">; }>>' is not assignable to type 'NeedsIds<Ids<{ readonly film: "flm"; }>>'.
+      Property 'device' is missing in type 'Ids<{ readonly film: "flm"; }>' but required in type '{ device: OwnKind<"device">; film: TimedKind<"film">; }'.
+  or one less
+    TS2322 Type 'NeedsIds<Ids<{ readonly film: "flm"; }>>' is not assignable to type 'NeedsIds<Ids<{ readonly film: "flm"; readonly device: Spec<"uuid", "">; }>>'.
+      Property 'device' is missing in type 'Ids<{ readonly film: "flm"; }>' but required in type '{ device: OwnKind<"device">; film: TimedKind<"film">; }'.
+  somebody else makes these
+    TS2339 Property 'create' does not exist on type 'EffectKind<Kind<"customer">, NeedsIds<Ids<{ readonly folder: "fol";  ... donly device: Spec<"uuid", "">; readonly customer: Spec<"foreign", "cus_">; readonly invoice: Spec<"number", "">; }>>>'.
+  and these the database counts
+    TS2339 Property 'create' does not exist on type 'EffectKind<Kind<"invoice", number>, NeedsIds<Ids<{ readonly folder:  ... donly device: Spec<"uuid", "">; readonly customer: Spec<"foreign", "cus_">; readonly invoice: Spec<"number", "">; }>>>'.
+  a bare UUID has no time
+    TS2339 Property 'at' does not exist on type 'EffectKind<OwnKind<"device">, NeedsIds<Ids<{ readonly folder: "fol"; rea ... donly device: Spec<"uuid", "">; readonly customer: Spec<"foreign", "cus_">; readonly invoice: Spec<"number", "">; }>>>'.
+  a text that nobody checked is no ID
+    TS2322 Type '{ readonly folder: string; readonly owner: string; readonly invoice: string | number; }' is not assignab ...  folder: Id<"folder", string>; readonly owner: Id<"user"> | Id<"customer">; readonly invoice: Id<"invoice", number>; }'.
+      Type 'string' is not assignable to type '{ [kind]: "folder"; }'.
+  a device has no prefix, so nobody can tell
+    TS2345 Argument of type '"device"' is not assignable to parameter of type '"customer" | "folder" | "user"'.
+  there is no such kind
+    TS2345 Argument of type '"team"' is not assignable to parameter of type '"customer" | "folder" | "user"'.
+  there is no such reason
+    TS2322 Type '"late"' is not assignable to type '"another kind" | "broken" | "not a number" | "not a string"'.
+  a schema is made of a kind
+    TS2345 Argument of type 'string' is not assignable to parameter of type 'AnyKind'.
+  a folder is no key of it
+    TS7053 Element implicitly has an 'any' type because expression of type 'Id<"folder", string>' can't be used to index type '{ readonly [x: string & { [kind]: "user"; }]: string; }'.
+  Effect would keep the old spelling of these
+    TS2345 Argument of type 'Codec<Id<"folder"> | Id<"user">, string, never, never>' is not assignable to parameter of type 'Key'.
+      Type 'unknown' is not assignable to type 'PropertyKey'.
+  a number is no key of an object
+    TS2345 Argument of type 'Codec<Id<"invoice", number>, string | number, never, never>' is not assignable to parameter of type 'Key'.
+      Type 'unknown' is not assignable to type 'PropertyKey'.
