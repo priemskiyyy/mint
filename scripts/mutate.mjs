@@ -35,8 +35,8 @@ const noticed = existsSync(memory)
 // A law that notices a bug has to meet the same random values when it is asked again. Every run has other ones.
 const { MINT_SEED = `${Date.now() % 1_000_000}` } = process.env;
 
-// Whatever takes longer says nothing about the bug.
-const LONGEST = 60_000;
+// Whatever takes longer says nothing about the bug. All tests take more than a minute on a small machine.
+const LONGEST = 300_000;
 
 const createCopy = (name) => {
   const copy = path.join(folder, name);
@@ -148,13 +148,21 @@ const runTests = async (copy, filter = []) => {
   return runVitest(copy, filter);
 };
 
-const findWhoNotices = async (copy, { name, by = noticed[name] }) => {
+const findWhoNotices = async (copy, { name, file, by = noticed[name] }) => {
   if (by !== undefined) {
     const answer = await runTests(copy, createFilter(by));
 
     if (answer.status === "noticed") {
       return answer;
     }
+  }
+
+  // Most are noticed next door, and all tests together take many times as long.
+  const own = file.split("/").slice(0, 2).join("/");
+  const answer = await runTests(copy, [`${own}/`]);
+
+  if (answer.status === "noticed") {
+    return answer;
   }
 
   return runTests(copy);
