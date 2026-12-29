@@ -1,0 +1,57 @@
+{
+  "name": "@priemskiyyy/mint-hono",
+  "version": "0.1.0",
+  "description": "Mint for Hono: a wrong ID in an address, a query or a header never reaches your code.",
+  "keywords": [
+    "hono",
+    "middleware",
+    "validator",
+    "id",
+    "typeid",
+    "uuidv7",
+    "branded-types",
+    "cloudflare-workers",
+    "mint"
+  ],
+  "type": "module",
+  "license": "MIT",
+  "homepage": "https://github.com/priemskiyyy/mint",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/priemskiyyy/mint.git",
+    "directory": "packages/hono"
+  },
+  "bugs": {
+    "url": "https://github.com/priemskiyyy/mint/issues"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "sideEffects": false,
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "default": "./dist/index.js"
+    }
+  },
+  "scripts": {
+    "build": "tsdown",
+    "lint:typescript": "tsc --noEmit && ../../tools/typescript-7/node_modules/.bin/tsc --noEmit && ../../tools/typescript-7/node_modules/.bin/tsc --noEmit --exactOptionalPropertyTypes false"
+  },
+  "peerDependencies": {
+    "@priemskiyyy/mint": ">=0.1.0 <0.2",
+    "hono": ">=4.10.0 <6"
+  },
+  "devDependencies": {
+    "@priemskiyyy/mint": "workspace:*",
+    "hono": "5.0.5"
+  }
+}
