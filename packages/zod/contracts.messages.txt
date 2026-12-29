@@ -1,0 +1,16 @@
+src/contracts/zod.contracts.ts
+  it may be a user
+    TS2345 Argument of type 'Id<"user"> | Id<"folder">' is not assignable to parameter of type 'Id<"folder">'.
+      Type '"user"' is not assignable to type '"folder"'.
+  a number is no text
+    TS2345 Argument of type 'Id<"invoice", number>' is not assignable to parameter of type 'Id<"folder">'.
+      Type 'Id<"invoice", number>' is not assignable to type 'string'.
+  a text that nobody checked is no ID
+    TS2322 Type '{ folder: string; owner: string; invoice: string | number; }' is not assignable to type '{ folder: Id<"folder", string>; owner: Id<"user"> | Id<"folder">; invoice: Id<"invoice", number>; }'.
+      Type 'string' is not assignable to type '{ [kind]: "folder"; }'.
+  the key of another kind
+    TS7053 Element implicitly has an 'any' type because expression of type 'Id<"folder">' can't be used to index type 'Record<Id<"user", string>, string>'.
+  a schema is made of a kind
+    TS2345 Argument of type 'string' is not assignable to parameter of type 'AnyKind'.
+  and not of its `parse`
+    TS2345 Argument of type '(value: unknown) => Parsed<Id<"folder", string>>' is not assignable to parameter of type 'AnyKind'.
