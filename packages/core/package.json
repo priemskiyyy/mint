@@ -1,0 +1,63 @@
+{
+  "name": "@priemskiyyy/mint",
+  "version": "0.1.0",
+  "description": "IDs that cannot be mixed up: one declaration gives the type, the maker, the check, the schema and the test helpers.",
+  "type": "module",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/priemskiyyy/mint.git",
+    "directory": "packages/core"
+  },
+  "bugs": {
+    "url": "https://github.com/priemskiyyy/mint/issues"
+  },
+  "homepage": "https://github.com/priemskiyyy/mint",
+  "publishConfig": {
+    "access": "public"
+  },
+  "sideEffects": false,
+  "files": [
+    "dist",
+    "skills",
+    "README.md",
+    "LICENSE"
+  ],
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "default": "./dist/index.js"
+    },
+    "./testing": {
+      "types": "./dist/testing.d.ts",
+      "import": "./dist/testing.js",
+      "default": "./dist/testing.js"
+    },
+    "./tools": {
+      "types": "./dist/tools.d.ts",
+      "import": "./dist/tools.js",
+      "default": "./dist/tools.js"
+    }
+  },
+  "scripts": {
+    "build": "tsdown",
+    "lint:typescript": "tsc --noEmit && tsc --noEmit -p tsconfig.bare.json && ../../tools/typescript-7/node_modules/.bin/tsc --noEmit && ../../tools/typescript-7/node_modules/.bin/tsc --noEmit --exactOptionalPropertyTypes false"
+  },
+  "keywords": [
+    "id",
+    "ids",
+    "typeid",
+    "uuidv7",
+    "branded-types",
+    "prefixed-id",
+    "standard-schema",
+    "typescript",
+    "react-native",
+    "cloudflare-workers",
+    "mint",
+    "tanstack-intent"
+  ]
+}
