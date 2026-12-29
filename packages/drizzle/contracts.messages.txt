@@ -1,0 +1,57 @@
+src/contracts/postgres.contracts.ts
+  a user is no folder
+    TS2769 No overload matches this call.
+      Object literal may only specify known properties, and 'folder' does not exist in type '{ folder: SQL<unknown>  ... ny> | undefined; owner?: SQL<unknown> | Id<"user"> | Id<"customer"> | Placeholder<string, any> | null | undefined; }[]'.
+  a folder is no owner
+    TS2769 No overload matches this call.
+      Object literal may only specify known properties, and 'folder' does not exist in type '{ folder: SQL<unknown>  ... ny> | undefined; owner?: SQL<unknown> | Id<"user"> | Id<"customer"> | Placeholder<string, any> | null | undefined; }[]'.
+  a text that nobody checked is no ID
+    TS2769 No overload matches this call.
+      Object literal may only specify known properties, and 'folder' does not exist in type '{ folder: SQL<unknown>  ... ny> | undefined; owner?: SQL<unknown> | Id<"user"> | Id<"customer"> | Placeholder<string, any> | null | undefined; }[]'.
+  somebody else makes the ID of a customer, so it has to be there
+    TS2769 No overload matches this call.
+      Type '{}' is missing the following properties from type '{ id: SQL<unknown> | (string & { [kind]: "customer"; }) | Placeholder<string, any>; }[]': length, pop, push, concat, and 29 more.
+  a folder is no member
+    TS2769 No overload matches this call.
+      Object literal may only specify known properties, and 'members' does not exist in type '{ members: SQL<unknown ...  | null | undefined; bills?: SQL<unknown> | Placeholder<string, any> | Id<"invoice", number>[] | null | undefined; }[]'.
+  also where they are UUIDs
+    TS2769 No overload matches this call.
+      Object literal may only specify known properties, and 'members' does not exist in type '{ members: SQL<unknown ...  | null | undefined; bills?: SQL<unknown> | Placeholder<string, any> | Id<"invoice", number>[] | null | undefined; }[]'.
+  a number that nobody checked is no ID
+    TS2769 No overload matches this call.
+      Object literal may only specify known properties, and 'members' does not exist in type '{ members: SQL<unknown ...  | null | undefined; bills?: SQL<unknown> | Placeholder<string, any> | Id<"invoice", number>[] | null | undefined; }[]'.
+  a column of another kind
+    TS2322 Type 'string & { [kind]: "note"; }' is not assignable to type 'Id<"folder">'.
+      Type '"note"' is not assignable to type '"folder"'.
+  a question with an ID of another kind
+    TS2769 No overload matches this call.
+      Argument of type 'PgColumn<{ name: "folder"; tableName: "files"; dataType: "string"; columnType: "PgText"; dat ... defined; generated: undefined; }, {}, { $type: Id<"folder", string>; }>' is not assignable to parameter of type 'never'.
+  or with a text that nobody checked
+    TS2769 No overload matches this call.
+      Argument of type 'PgColumn<{ name: "folder"; tableName: "files"; dataType: "string"; columnType: "PgText"; dat ... defined; generated: undefined; }, {}, { $type: Id<"folder", string>; }>' is not assignable to parameter of type 'never'.
+  a customer has no UUID
+    TS2353 Object literal may only specify known properties, and 'as' does not exist in type 'ColumnOptions'.
+  there is no such type
+    TS2322 Type '"bytes"' is not assignable to type '"uuid"'.
+  a column is made of a kind
+    TS2345 Argument of type 'string' is not assignable to parameter of type 'AnyKind'.
+src/contracts/sqlite.contracts.ts
+  a user is no folder
+    TS2769 No overload matches this call.
+      Object literal may only specify known properties, and 'folder' does not exist in type '{ folder: SQL<unknown>  ... ny> | undefined; owner?: SQL<unknown> | Id<"user"> | Id<"customer"> | Placeholder<string, any> | null | undefined; }[]'.
+  a text that nobody checked is no ID
+    TS2769 No overload matches this call.
+      Object literal may only specify known properties, and 'folder' does not exist in type '{ folder: SQL<unknown>  ... ny> | undefined; owner?: SQL<unknown> | Id<"user"> | Id<"customer"> | Placeholder<string, any> | null | undefined; }[]'.
+  somebody else makes the ID of a customer, so it has to be there
+    TS2769 No overload matches this call.
+      Type '{}' is missing the following properties from type '{ id: SQL<unknown> | (string & { [kind]: "customer"; }) | Placeholder<string, any>; }[]': length, pop, push, concat, and 29 more.
+  a column of another kind
+    TS2322 Type 'string & { [kind]: "note"; }' is not assignable to type 'Id<"folder">'.
+      Type '"note"' is not assignable to type '"folder"'.
+  a question with an ID of another kind
+    TS2769 No overload matches this call.
+      Argument of type 'SQLiteColumn<{ name: "folder"; tableName: "files"; dataType: "string"; columnType: "SQLiteTe ... d; }, {}, { length: number | undefined; $type: Id<"folder", string>; }>' is not assignable to parameter of type 'never'.
+  SQLite has no type for a UUID
+    TS2353 Object literal may only specify known properties, and 'as' does not exist in type 'ColumnOptions'.
+  a column is made of a kind
+    TS2345 Argument of type 'string' is not assignable to parameter of type 'AnyKind'.
