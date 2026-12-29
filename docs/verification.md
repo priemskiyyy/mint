@@ -66,7 +66,7 @@ React Native has another engine and no random numbers of its own, so this is wha
 | Android, an emulator  | 2026-12-29 | Eleven of eleven `ok`, on Android 9 for x86, in the Hermes of React Native 0.88 and with the random numbers of `expo-crypto`, as a release. The same app with a planted bug in the counter said `NO` |
 | A real Android phone  |            | Nobody has tried                                                                                                                                                                                     |
 | iOS, a simulator      |            | Nobody has tried. It needs a Mac                                                                                                                                                                     |
-| **A real iPhone**     |            | **Nobody has tried. Nothing is published before that**                                                                                                                                               |
+| **A real iPhone**     |            | **Nobody has tried, and 0.1.0 was published without it**                                                                                                                                             |
 
 ## What we know, and leave
 
